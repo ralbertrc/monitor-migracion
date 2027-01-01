@@ -1,3 +1,5 @@
+<img src="img/logo.svg" alt="Logo de Monitor Migración" width="120">
+
 # Monitor Migración
 
 App Android que revisa tus solicitudes en el portal `personal.migracion.gob.do` y te avisa cuando algo cambia. También te recuerda los plazos y las citas.
